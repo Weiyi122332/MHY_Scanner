@@ -1,0 +1,27 @@
+# Local credentials and logs
+Config/
+**/Config/
+*.log
+*.dmp
+.env
+.env.*
+!.env.example
+PlaybackSession.dat
+userinfo*.json
+.codex/
+.agents/
+# Native dependencies, builds and local upstream reference
+.deps/
+build/
+app/
+dist/
+upstream/
+native-tests-*/
+.vs/
+CMakeUserPresets.json
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.tmp

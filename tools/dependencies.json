@@ -1,0 +1,33 @@
+{
+  "qt": {
+    "version": "6.8.3",
+    "url": "https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_msvc2022_64/6.8.3-0-202503201308qtbase-Windows-Windows_11_23H2-MSVC2022-Windows-Windows_11_23H2-X86_64.7z",
+    "sha256": "41688269FAC0565DB956C66D9EECAE777D16197E0C02CD81B88640C1F5D73D3F"
+  },
+  "webview2": {
+    "version": "1.0.3179.45",
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.3179.45/microsoft.web.webview2.1.0.3179.45.nupkg",
+    "sha256": "70BD381C5D67F97A6A80294001CDE125AB5B24B6D36098AD901D8E15EFD752D0"
+  },
+  "qttranslations": {
+    "version": "6.8.3",
+    "url": "https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_msvc2022_64/6.8.3-0-202503201308qttranslations-Windows-Windows_11_23H2-MSVC2022-Windows-Windows_11_23H2-X86_64.7z",
+    "sha256": "C78FEF2EFF30B880E1AA9B049EFF8A283431BC2D7E03132143279B5480D95418"
+  },
+  "ffmpeg": {
+    "version": "N-128915-g3d16b774d7-20261115",
+    "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-11-15-12-40/ffmpeg-N-128915-g3d16b774d7-win64-gpl-shared.zip",
+    "sha256": "F141B8BDC4950EFFB2709E7B635AE58EA1E0038C671848C72450FB4D63E8DFE8",
+    "directory": "ffmpeg-N-128915-g3d16b774d7-win64-gpl-shared"
+  },
+  "opencv": {
+    "version": "4.12.0",
+    "url": "https://github.com/opencv/opencv.git",
+    "commit": "49486f61fb25722cbcf586b7f4320921d46fb38e"
+  },
+  "opencv_contrib": {
+    "version": "4.12.0",
+    "url": "https://github.com/opencv/opencv_contrib.git",
+    "commit": "d943e1d61c8bc556a13783e1546ee7c1a9e0b1cf"
+  }
+}
